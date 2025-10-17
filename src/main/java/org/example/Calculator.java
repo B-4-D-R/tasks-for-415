@@ -8,4 +8,6 @@ public class Calculator {
         if (b == 0) throw new ArithmeticException("Cannot divide by zero");
         return (double) a / b;
     }
+    public int square(int x) { return x * x; }
+
 }
